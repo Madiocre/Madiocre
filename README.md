@@ -52,8 +52,3 @@ I'm a Full-Stack Engineer and ALX SE Graduate specializing in clean architecture
 * **Secure Video Sharing:** Cross-platform desktop/mobile application leveraging React, Rust, Tauri, and Kotlin to distribute AES-256 encrypted videos securely via hardware-locked access keys.
 
 ---
-
-### 📊 GitHub Stats
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Madiocre&show_icons=true&theme=radical&hide_border=true" alt="Madiocre's GitHub Stats" />
-</p>
